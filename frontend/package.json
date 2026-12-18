@@ -13,7 +13,7 @@
     "echarts-for-react": "^3.0.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "6.30.6"
+    "react-router-dom": "7.18.8"
   },
   "devDependencies": {
     "@types/react": "18.3.31",
@@ -21,7 +21,7 @@
     "@vitejs/plugin-react": "^4.3.4",
     "rollup": "npm:@rollup/wasm-node@4.65.0",
     "typescript": "^5.6.3",
-    "vite": "6.4.5"
+    "vite": "6.4.6"
   },
   "overrides": {
     "rollup": "npm:@rollup/wasm-node@4.65.0"
